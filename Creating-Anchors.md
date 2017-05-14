@@ -1,5 +1,15 @@
-# Creating Anchors Manually #
+Anchors represent all of the named entities an NLP should extract from text. They are represented as classes in the domain ontology.
 
+# Creating Anchors Manually #
+It is best to map your anchors to a controlled vocabulary for help with common synonyms and other lexical variants. We recommend using the [UTS browser](https://uts.nlm.nih.gov).
+
+1. Open/Click on the Classes Tab in Protege.
+1. Navigate to the Anchor class (owl:Thing -> Lexicon -> Anchor) and click on the class.
+2. In Protege, click the Add subclass button.
+3. Type in a unique name for the named entity and click OK.
+4. Once the class has been created, click on the new class if it is not already highlighted. In the Annotations viewer, click on the +.
+5. Click on the annotation property "preferredTerm" in the left panel. On the right, type in the preferred term for the concept. You can also select the language under the text box (optional). Click OK.
+6. Repeat steps 4 & 5 for any synonyms, misspellings, regular expressions, subjective expression, codes, and or alternate codes that are related to the concept.
 
 
 # Creating Anchors Using NobleCoder #
