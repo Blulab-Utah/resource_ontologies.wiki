@@ -11,6 +11,8 @@ It is best to map your anchors to a controlled vocabulary for help with common s
 5. Click on the annotation property "preferredTerm" in the left panel. On the right, type in the preferred term for the concept. You can also select the language under the text box (optional). Click OK.
 6. Repeat steps 4 & 5 for any synonyms, misspellings, regular expressions, subjective expression, codes, and or alternate codes that are related to the concept.
 
+**NOTE: You must provide at least one preferredTerm for proper NLP extraction.**
+
 
 # Creating Anchors Using NobleCoder #
 
