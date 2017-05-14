@@ -8,3 +8,8 @@
 3. Save the ontology in OWL/XML format by clicking on File -> Save.
 4. Once the ontology is saved, click on the + button next to Direct Imports.
 5. Click on the option "Import an ontology contained in a document located on the web" and click Next.
+6. Copy/paste or type in the URI of the Schema ontology (<http://blulab.chpc.utah.edu/ontologies/v2/Schema.owl>. Click on Continue.
+7. Once the import is confirmed, click on Finish.
+8. Make sure to save the ontology
+
+You can then move on to creating anchors, compound anchors, modifiers and annotation variables.
