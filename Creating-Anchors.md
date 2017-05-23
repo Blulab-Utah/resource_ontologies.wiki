@@ -19,3 +19,7 @@ It is best to map your anchors to a controlled vocabulary for help with common s
 
 
 # Creating Compound Anchors #
+If you have a concept that cannot be found in an existing terminology but consists of more than one concept found in a terminology (e.g. "recurrent malignant melanoma"), you can add the two concepts (e.g. "Recurrence" and "Malignant Melanoma") as anchors and then link them together to form a compound anchor.
+
+1. Add the two concepts as anchors (see above).
+2. Create a subclass of the CompoundAnchor class representing the compound anchor (e.g. "Recurrent Malignant Melanoma").
