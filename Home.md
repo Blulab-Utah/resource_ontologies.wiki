@@ -12,6 +12,7 @@ The models can also be opened by using the following URIs in an ontology editor:
 * **Modifier**: <http://blulab.chpc.utah.edu/ontologies/v2/Modifier.owl>
 * **ConText**: <http://blulab.chpc.utah.edu/ontologies/v2/ConText.owl>
 * **TermMapping**: <http://blulab.chpc.utah.edu/ontologies/TermMapping.owl>
+* **Example Pneumonia Domain**: <http://blulab.chpc.utah.edu/ontologies/examples/pneumonia.owl>
 
 **TermMapping.owl**: This file contains a list of annotation properties to hold preferredTerms, synonymns, misspellings, codes, alternateCodes, and regex. It is imported into all of the other files.
 
@@ -20,3 +21,5 @@ The models can also be opened by using the following URIs in an ontology editor:
 **Modifier.owl**: This file extends the ConText.owl file to include a hierarchy of modifier terms that are beneficial for biomedical NLP information extraction. Also, included are instances that contain the lexical cues for each modifier class.
 
 **Schema.owl**: This file contains an NLP schema that models the types of annotations that can be created from NLP systems. It contains a hierarcy of semantic categories that can be associated with certain linguistic and semantic modifiers. This file is imported into a domain ontology to create domain specific variables for extraction.
+
+**pneumonia.owl**: This file is an example domain ontology that is based on the CDC case definition for pneumonia.
