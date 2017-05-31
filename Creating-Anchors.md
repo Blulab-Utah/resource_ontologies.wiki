@@ -23,3 +23,9 @@ If you have a concept that cannot be found in an existing terminology but consis
 
 1. Add the two concepts as anchors (see above).
 2. Create a subclass of the CompoundAnchor class representing the compound anchor (e.g. "Recurrent Malignant Melanoma").
+3. In the annotations viewer, click on the +.
+4. In the left hand panel, click on "preferredTerm". On the right, type in the preferred term. You can also select the language under the text box (optional). Click Ok.
+5. Repeat step 4 for any misspellings, synonyms, codes, alternate codes, regular expressions or subjective expressions related to the compound anchor.
+6. In the annotations viewer, click on the +.
+7. In the left hand panel click on "widowSize". In the right side panel, enter in an integer representing how many tokens may exist in between the two terms (e.g. if the window size is set to 6, the term "Recurrence" and the term "Malignant Melanoma" must occur within 6 word tokens of each other).
+8. To link the two anchor terms, you will need to add an [TODO]
