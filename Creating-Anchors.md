@@ -33,7 +33,7 @@ If you have a concept that cannot be found in an existing terminology but consis
 ## To Create An Ordered Compound Anchor ##
 An ordered compound anchor specifies the specific order of concepts (e.g "Recurrence" must occur before "Malignant Melanoma").
 
-9. Type in Class Expression Editor, "hasCompoundArgument1 some <Anchor Class1>".
+9. Type in Class Expression Editor, `hasCompoundArgument1 some <Anchor Class1>`.
 10. Repeat previous step up to a total of five times changing the property hasCompoundArgument# to order the classes appropriately. For example, the Compound Anchor, "Recurrent Malignant Melanoma" class would have the following restrictions:
 - hasCompoundArgument1 some "Recurrence"
 - hasCompoundArgument2 some "Malignant Melanoma"
