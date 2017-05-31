@@ -10,7 +10,6 @@ It is best to map your anchors to a controlled vocabulary for help with common s
 4. Once the class has been created, click on the new class if it is not already highlighted. In the Annotations viewer, click on the +.
 5. Click on the annotation property "preferredTerm" in the left panel. On the right, type in the preferred term for the concept. You can also select the language under the text box (optional). Click OK.
 6. Repeat steps 4 & 5 for any synonyms, misspellings, regular expressions, subjective expression, codes, and or alternate codes that are related to the concept.
-- If you want to specify a specific order of the anchors, type "hasCompoundAnchor1 some <Anchor Class 1>"
 
 **NOTE: You must provide at least one preferredTerm for proper NLP extraction.**
 
@@ -32,5 +31,11 @@ If you have a concept that cannot be found in an existing terminology but consis
 8. To link the two anchor terms, you will need to add an equivalence restriction to the class. Click on the + next to "Equivalent To" to add the appropriate expression below.
 
 ## To Create An Ordered Compound Anchor ##
+An ordered compound anchor specifies the specific order of concepts (e.g "Recurrence" must occur before "Malignant Melanoma").
+
+9. Type in Class Expression Editor, "hasCompoundArgument1 some <Anchor Class1>".
+10. Repeat previous step up to a total of five times changing the property hasCompoundArgument# to order the classes appropriately. For example, the Compound Anchor, "Recurrent Malignant Melanoma" class would have the following restrictions:
+- hasCompoundArgument1 some "Recurrence"
+- hasCompoundArgument2 some "Malignant Melanoma"
 
 ## To Create An Unordered Compound Anchor ##
