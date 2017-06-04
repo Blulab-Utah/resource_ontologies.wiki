@@ -42,7 +42,7 @@ If you have a concept that cannot be found in an existing terminology but consis
 4. In the left hand panel, click on "preferredTerm". On the right, type in the preferred term. You can also select the language under the text box (optional). Click Ok.
 5. Repeat step 4 for any misspellings, synonyms, codes, alternate codes, regular expressions or subjective expressions related to the compound anchor.
 6. In the annotations viewer, click on the +.
-7. In the left hand panel click on "widowSize". In the right side panel, enter in an integer representing how many tokens may exist in between the two terms (e.g. if the window size is set to 6, the term "Recurrence" and the term "Malignant Melanoma" must occur within 6 word tokens of each other).
+7. In the left hand panel click on "windowSize". In the right side panel, enter in an integer representing how many tokens may exist in between the two terms (e.g. if the window size is set to 6, the term "Recurrence" and the term "Malignant Melanoma" must occur within 6 word tokens of each other).
 8. To link the two anchor terms, you will need to add an equivalence restriction to the class. Click on the + next to "Equivalent To" to add the appropriate expression below.
 
 ## To Create An Ordered Compound Anchor ##
