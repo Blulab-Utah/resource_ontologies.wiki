@@ -15,7 +15,10 @@ It is best to map your anchors to a controlled vocabulary for help with common s
 
 
 # Creating Anchors Using NobleCoder #
-
+You must download and install terminologies in [NobleCoder](http://noble-tools.dbmi.pitt.edu) based on instructions on the website. 
+1. Open NobleCoder.
+2. In the menu, click on File -> Export.
+3. In the Terminology Exporter, TODO...
 
 
 # Creating Compound Anchors #
