@@ -23,11 +23,11 @@ You must download and install terminologies in [NobleCoder](http://noble-tools.d
 5. Type in the concept that you would like to export and click on the search button.
 6. Select the best concept from the list (e.g. make sure it is highlighted), and then click on Ok.
 7. Back in the Terminology Exporter, in the Advanced Settings:
--Check "Enrich concepts from another terminology" and select NCI_Metathesaurus to enrich the synonyms (optional).
--Check "Use custom property map". Click on the "Property Mapping" button. In the popup window, check the "Import property mappings from an online resource." Click Ok.
--Check "Limit recursion depth" if you would like to restrict the number of ancestors you would like to include in the export (e.g. If you type "1", only the concept you selected will be imported. If you type "2", the concept you selected and it's direct subclasses will be imported.) (optional).
--Check "Use parent class" and type in the class name you would like to export the classes under (e.g. If you type "Anchor", all of the classes that will be exported will be subclasses of the Anchor class.) (optional).
--Check "Filter bad synonyms" if you would like us to filter out synonyms that are not NLP-friendly.
+- Check "Enrich concepts from another terminology" and select NCI_Metathesaurus to enrich the synonyms (optional).
+- Check "Use custom property map". Click on the "Property Mapping" button. In the popup window, check the "Import property mappings from an online resource." Click Ok.
+- Check "Limit recursion depth" if you would like to restrict the number of ancestors you would like to include in the export (e.g. If you type "1", only the concept you selected will be imported. If you type "2", the concept you selected and it's direct subclasses will be imported.) (optional).
+- Check "Use parent class" and type in the class name you would like to export the classes under (e.g. If you type "Anchor", all of the classes that will be exported will be subclasses of the Anchor class.) (optional).
+- Check "Filter bad synonyms" if you would like us to filter out synonyms that are not NLP-friendly.
 8. Click on the Browse button and browse to the location of the local domain ontology.
 9. Click on the "Preview" button to look at the list of classes that will be exported (optional).
 10. Click on the "Export" button. Once the list of classes have been displayed on the right, you can then go to your ontology and open/reload the ontology to see the newly copied classes.
