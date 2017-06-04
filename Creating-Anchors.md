@@ -39,3 +39,9 @@ An ordered compound anchor specifies the specific order of concepts (e.g "Recurr
 - `hasCompoundArgument2 some "Malignant Melanoma"`
 
 ## To Create An Unordered Compound Anchor ##
+An unordered compound anchor specifies concepts that may occur in any order.
+
+9. Type in Class Expression Editor, `hasCompoundArgument some <Anchor Class>`.
+10. Repeat previous step for all all compound anchor arguments. For example, the Compound Anchor, "Recurrent Malignant Melanoma" class would have the following restrictions:
+- `hasCompoundArgument some "Recurrence"`
+- `hasCompoundArgument some "Malignant Melanoma"`
