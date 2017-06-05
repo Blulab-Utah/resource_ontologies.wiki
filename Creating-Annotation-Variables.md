@@ -6,9 +6,10 @@
 
 - `hasAnnotationType some MentionAnnotation` (required)
 - `hasAnchor some 'Recurrent Malignant Melanoma'` (required)
-- `hasCertainty some (DefiniteExistence_Certainty or ProbaleExistence_Certainty)`
+- `hasCertainty some (DefiniteExistence_Certainty or ProbableExistence_Certainty)`
 - `hasExperiencer some Patient_Experiencer`
 - `hasTemporality some Overlap_DocTimeRel`
 
 
 # Linking Annotation Variables to Other Annotation Variables #
+To link one Annotation Variable to another, you can add an equivalence axiom using one of the object properties under "hasRelation".
