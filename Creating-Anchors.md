@@ -45,7 +45,7 @@ If you have a concept that cannot be found in an existing terminology but consis
 7. In the left hand panel click on "windowSize". In the right side panel, enter in an integer representing how many tokens may exist in between the two terms (e.g. if the window size is set to 6, the term "Recurrence" and the term "Malignant Melanoma" must occur within 6 word tokens of each other).
 8. To link the two anchor terms, you will need to add an equivalence restriction to the class. Click on the + next to "Equivalent To" to add the appropriate expression below.
 
-**NOTE: You must provide at least one preferredTerm and a window size.**
+**NOTE: You must provide at least one preferredTerm and a window size for proper NLP extraction.**
 
 ## To Create An Ordered Compound Anchor ##
 An ordered compound anchor specifies the specific order of concepts (e.g "Recurrence" must occur before "Malignant Melanoma").
