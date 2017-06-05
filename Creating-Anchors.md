@@ -63,9 +63,10 @@ An unordered compound anchor specifies concepts that may occur in any order.
 
 # Adding isAnchorOf properties to Anchors and Compound Anchors #
 Once you have created the Annotation Variables related to an Anchor or Compound Anchor, you must add the transitive property `isAnchorOf` to all of the Anchor and Compound Anchor classes that are related to that annotation variable. For example, if you have an Annotation Variable "Recurrent malignant melanoma mention" and it is defined as:
+
 `"Recurrent malignant melanoma mention" = hasAnchor some 'Recurrent Malignant Melanoma'`
 
 Then, on the "Recurrent Malignant Melanoma" class, you will have to click the "+" next to SubClassOf and add the following axiom:
 `isAnchorOf some 'Recurrent malignant melanoma mention'
 
-This relationship is required for NobleMentions to run properly.
+**NOTE: This relationship is required for NobleMentions to run properly.**
